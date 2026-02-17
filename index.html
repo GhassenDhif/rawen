@@ -1,15 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="main.js" type="text/javascript"></script><title>Flowers</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="romantic.css" />
+  <title>Flowers</title>
 </head>
-    
+
 <body class="not-loaded">
-    <div class="night"></div>
+
+  <div class="night"></div>
+  <audio id="bg-music" src="music/omrum.mp3" preload="auto" loop></audio>
+
+
+  <div class="loveFrame">
+  <div class="loveFrame__content">
+    <h2>For You 💌</h2>
+    <p>
+      From the first moment I saw you,<br>
+      something in my heart felt different. ❤<br><br>
+
+      You are my calm in chaos,<br>
+      my smile in silence,<br>
+      my favorite place to rest my thoughts. 🌙✨<br><br>
+
+      I don’t just love you…<br>
+      I choose you. Every single day. 💗
+    </p>
+  </div>
+</div>
+
+  <!-- Orbit circle -->
+  <div class="orbit" id="orbit"></div>
+
+  <!-- Surprise button -->
+  <button class="surpriseBtn" id="surpriseBtn">🎁 Surprise</button>
+
+  <!-- Love Modal -->
+  <div class="loveModal" id="loveModal">
+    <div class="loveModal__backdrop" id="loveBackdrop"></div>
+
+    <div class="loveModal__panel">
+      <div class="loveModal__title">💌 Select here…</div>
+
+      <div class="loveModal__msg" id="loveText">
+        I just want to say… I love you so much ❤
+      </div>
+
+      <div class="loveModal__actions">
+        <button class="btnYes" id="btnYes">
+          Ok I excuse you, I love you 💗
+        </button>
+        <button class="btnNo" id="btnNo">No ❌</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Media Modal -->
+  <div class="modal" id="modal">
+    <div class="modal__backdrop" id="modalClose"></div>
+
+    <div class="modal__panel">
+      <button class="modal__x" id="modalX">✕</button>
+
+      <div class="modal__header">
+        <div class="modal__title">❤ For You ❤</div>
+        <div class="modal__subtitle" id="modalMsg"></div>
+      </div>
+
+      <div class="modal__media" id="modalMedia"></div>
+    </div>
+  </div>
+
+  <!-- ✅ Flowers animation (ONLY ONCE) -->
+  <div class="flowers">
+ 
+
     <div class="flowers">
       <div class="flower flower--1">
         <div class="flower__leafs flower__leafs--1">
@@ -306,5 +374,13 @@
         </div>
       </div>
     </div>
+
+  </div>
+
+  <!-- scripts MUST be last -->
+  <script src="main.js"></script>
+  <script src="main2.js" defer></script>
+
 </body>
 </html>
+
